@@ -1,6 +1,6 @@
 ## Namespaces
 
-### The following are the Namespaces of Chess.
+### The following are the Namespaces of Chess and its children.
 
 - ### [**_ChessImplementation_**]()
   - [_Chess.cs_]()
