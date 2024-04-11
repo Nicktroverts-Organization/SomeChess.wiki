@@ -16,7 +16,6 @@
         - [_ChessPieces_]()
           - [ChessPiece.cs]()
           - [ChessPieceCollection.cs]()
-        - [_Enums_]()
       - [**_Enums_**]()
     
 - ## [?]()
