@@ -2,7 +2,7 @@
 
 ### The following are the Namespaces of Chess and its children.
 
-- ### [**_GameEngine_**]()
+- ### [**_GameEngine_**](https://github.com/Nicktroverts-Organization/SomeChess/wiki/Chess-%E2%80%90-Namespaces-%E2%80%90-GameEngine)
   - #### [**_ChessImplementation_**](https://github.com/Nicktroverts-Organization/SomeChess/wiki/Chess-%E2%80%90-Namespaces-%E2%80%90-GameEngine-%E2%80%90-ChessImplementation)
     - [_Chess.cs_]()
     - [_ChessBoard_]()
