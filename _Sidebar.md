@@ -1,7 +1,7 @@
 # Introduction
 
-- [Home](https://github.com/Nicktroverts-Organization/SomeChess/wiki)
-  - [Placeholder]()
+- ## [Home](https://github.com/Nicktroverts-Organization/SomeChess/wiki)
+  - ### [Placeholder]()
 
 # Documentation
 
