@@ -8,7 +8,7 @@
 - ## [**Chess**](https://github.com/Nicktroverts-Organization/SomeChess/wiki/Chess)
   - ### [**Namespaces**](https://github.com/Nicktroverts-Organization/SomeChess/wiki/Chess-%E2%80%90-Namespaces)
     - [**_GameEngine_**]()
-      - [**_ChessImplementation_**]()
+      - [**_ChessImplementation_**](https://github.com/Nicktroverts-Organization/SomeChess/wiki/Chess-%E2%80%90-Namespaces-%E2%80%90-GameEngine-%E2%80%90-ChessImplementation)
         - [_Chess.cs_]()
         - [_ChessBoard_]()
           - [ChessBoard.cs]()
