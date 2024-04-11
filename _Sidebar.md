@@ -6,7 +6,7 @@
 # Documentation
 
 - ## [**Chess**](https://github.com/Nicktroverts-Organization/SomeChess/wiki/Chess)
-  - ### [**Namespaces**](https://github.com/Nicktroverts-Organization/SomeChess/wiki/Chess%E2%80%90Namespaces)
+  - ### [**Namespaces**](https://github.com/Nicktroverts-Organization/SomeChess/wiki/Chess-%E2%80%90-Namespaces)
     - [**_ChessImplementation_**]()
       - [_Chess.cs_]()
       - [_ChessBoard_]()
